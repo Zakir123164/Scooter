@@ -1,0 +1,666 @@
+/* -------------------------- fontlink ------------------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+
+/* -------------------- css customs link ----------------------------- */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 100%;
+    max-width: 100%;
+    vertical-align: middle;
+}
+
+ul,ol{
+    list-style: none;
+}
+
+ a{
+    display: inline-block;
+    text-decoration: none;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+    --text-color:#42454A;
+    --Ubuntu:"Ubuntu", sans-serif;}
+
+    /* --------------------- common head ----------------------------------- */
+    .common-head{
+      text-align: center;
+    }
+   
+    .common-head h2{
+      font-size:50px;
+      font-family:var(--Ubuntu);
+      font-weight:700 ;
+      color:var(--text-color);
+    }
+      .common-head p{
+      font-size:20px;
+      font-family:var(--Ubuntu);
+      font-weight:400 ;
+      color:var(--text-color);
+        padding-top: 34px;}
+/* -------------------------- navbar part start -------------------------------- */
+.main-menu{
+    border-bottom: 1px solid #EAE8F3;
+    padding-top: 27px;
+    padding-bottom: 25px;
+}
+
+.main-menu img{
+    width: 70px;
+}
+.main-menu ul li a{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: var(--Ubuntu);
+    color:var(--text-color) !important;
+}
+
+.main-menu ul{
+    gap: 77px;
+}
+
+.main-menu .navbarButton a:nth-child(1){
+    margin-right: 25px;
+    
+}
+.main-menu .navbarButton a:nth-child(2){
+
+    background:var(--text-color);
+    color:#fff;
+}
+
+.main-menu .navbarButton a{
+    padding: 16px 26px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: var(--Ubuntu);
+    color: var(--text-color);
+}
+
+/* --------------------------- banner part start -------------------------------------- */
+
+#banner{
+    padding-top:84px;
+    position: relative;
+}
+.banner-text h2{
+    max-width:586px;
+    font-size:90px;
+    font-weight:300;
+    font-family: var(--Ubuntu);
+    color: var(--text-color);
+    text-transform:uppercase;
+}
+
+.banner-text h1{
+    font-weight: 700;
+     max-width:586px;
+    font-size:90px;
+    color: var(--text-color);
+    text-transform: uppercase;
+}
+
+/* -------------------------- text animation ---------------------------- */
+
+h1{
+
+  background: var(--text-color);
+  background-clip:text;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid;
+  animation: type 1.5s steps(90) 1.5s 1 normal both, cursor 1s step-end infinite;
+  position: relative;
+}
+
+@keyframes type {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes cursor {
+  50% {
+    border-color: transparent;
+  }
+}
+
+
+.banner-text .line{
+    max-width: 335px;
+    height: 4px;
+    background: var(--text-color);
+    margin-top: 93px;
+}
+
+.banner-text p{
+    max-width: 353px;
+    font-size:22px;
+    font-weight: 400;
+    font-family: var(--Ubuntu);
+    line-height: 34px;
+    margin-top: 62px;
+    margin-bottom:44px;}
+
+ /* ---------------------------- button part ------------------------------------- */
+.banner-button{
+    display: flex;
+    gap: 50px;
+    
+}
+
+.button {
+  --width: 200px;
+  --height: 60px;
+  --button-color: #222;
+  --tooltip-color: #fff;
+  width: var(--width);
+  height: var(--height);
+  background: var(--button-color);
+  position: relative;
+  text-align: center;
+  border-radius: 0.45em;
+  font-family: var(--Ubuntu);
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-wrapper,.text,.icon {
+  overflow: hidden;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  color: #fff;
+}
+
+.text {
+  text-transform: uppercase;
+  top: 0;
+}
+
+.text,.icon {
+  transition: top 0.5s;
+}
+
+.icon {
+  color:var(--text-color);
+  top: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.button:hover {
+  background:#fff;
+  border: 1px solid #17181A;
+  transition: all linear 0.8s;
+}
+
+.button:hover .text {
+  top: -100%;
+}
+
+.button:hover .icon {
+  top: 0;
+
+}
+
+.banner-button p{
+    max-width: 87px;
+    font-size: 18px;
+    font-weight: 500;
+    font-family:var(--Ubuntu);
+    color: var(--text-color);
+    line-height: 25px;
+    
+}
+.banner-button a img{
+    width: 80px;
+    animation: round 4s linear infinite;
+    position: relative;
+}
+
+@keyframes round {
+    from{
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.round-image{
+  position: relative;
+}
+.round-image button{
+  font-size: 20px;
+  border: none;
+  background: transparent;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.banner-image{
+    max-width: 856px;
+    position: absolute;
+    top:31px;
+    right: 0;
+}
+
+/* ---------------------------------------------- counter part start ------------------- */
+  #counterup{
+    padding-top: 209px;
+    padding-bottom: 127px;
+  }
+
+  .counter_row{
+    display: flex;
+    justify-content: space-between;
+  }
+  .singelCounter{
+    width: 174px;
+    height: 137px;
+    border-radius: 7px;
+    border: 1px solid #f4f4f4;
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap:18px;
+  }
+.singelCounter span{
+   font-size:40px;
+   font-family: var(--Ubuntu);
+   font-weight:700;
+   color: var(--text-color);
+}
+.singelCounter h2{
+   font-size:18px;
+   font-family: var(--Ubuntu);
+   font-weight:700;
+   color: var(--text-color);
+}
+.singelCounter p{
+   font-size:13px;
+   font-family: var(--Ubuntu);
+   font-weight:400;
+   color: var(--text-color);
+}
+
+/* --------------------------- counter part end------------------------------------------- */
+
+/* ------------------------------------ information part start ----------------------------- */ 
+.product-item{
+  padding-top:121px;
+}
+.product-image{
+  width: 748px;
+}
+.product-row{
+ display: flex;
+ justify-content: space-between;
+}
+
+/* --------------------------------------- information part end ---------------------------- */
+
+/* ------------------------------Efficiency part start ---------------------------------------- */
+
+#Effeciency{
+  margin-top:264px ;
+}
+.efficiencyImage{
+  width: 1335px;
+  margin-top:56px;
+}
+/* ------------------------------Efficiency part end---------------------------------------- */
+
+/* ------------------------------Accessories part start ---------------------------------------- */
+#Accessories{
+  padding-top:292px;
+  position: relative;
+}
+.accessories-row{
+  padding-top: 112px; 
+ 
+} 
+
+.accessories-text h2{
+  font-size:50px;
+  font-family: var(--Ubuntu);
+  font-weight:700;
+  color: var(--text-color);
+  margin-top: 48px;
+ }
+.singelItems{
+  display: flex;
+  align-items: center; 
+  gap: 18px; 
+  margin-top:33px;
+
+}
+.singelItems .asccSingelItemImg{
+    width: 49px;
+}
+
+.singelItems p{
+  font-size: 20px;
+  font-family: var(--Ubuntu);
+  font-weight: 400;
+  color: var(--text-color);
+}
+
+.shopping-row{
+    padding-top: 131px;
+}
+.shopping{
+  float: right;
+  /* display: flex;
+ flex-direction: column; */
+}
+
+.shopping-image{
+  width: 779px;
+  position: absolute;
+  bottom:225px;
+  left: 100px;
+}
+
+.more{
+  max-width: 570px;
+  height: 94px;
+  border:2px solid var(--text-color);
+  border-radius: 10px;
+  font-size: 30px;
+  font-family: var(--Ubuntu);
+  font-weight: 700;
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 74px auto 0;
+}
+/* ------------------------------Accessories part End  ---------------------------------------- */
+
+/* ---------------------------------------Gellery part start -------------------------------------  */
+#gallery{
+  margin-top:127px;
+}
+.scooterImage{
+  margin-top: 302px;
+}
+.scooter-buttons a:nth-child(1){
+       margin-top: 55px;
+
+}
+.scooter-buttons a{
+  max-width: 570px;
+  height: 94px;
+  border:2px solid var(--text-color);
+  border-radius: 10px;
+  font-size: 30px;
+  font-family: var(--Ubuntu);
+  font-weight: 700;
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 27px;
+}
+
+.scooterImagepart2:nth-child(1){
+  margin-top:112px;
+  margin-bottom:96px;
+}
+/* ---------------------------------------Gellery part end -------------------------------------  */
+
+/* ---------------------------------------colour part start -------------------------------------  */
+#colors{
+  margin-top: 128px;
+  
+}
+.slider-image{
+  width: 246px !important;
+  margin-right:104px;
+}
+.slider-nav .slider-image:nth-child(4){
+  margin-right:0;
+}
+.slick-list{
+  padding: 0 !important;
+}
+.color-slider{
+  position: relative;
+  margin-top: 152px;
+
+}
+.slider-buttons{
+  position: absolute;
+  left: 0;
+  bottom: -170px;
+  display: flex;
+}
+ /* ---------------------------------------Colour part end -------------------------------------  */ 
+
+ /* ---------------------------------------- Testimonial part start ------------------------------ */
+ #Testimonial{
+    margin-top: 391px;
+    padding-top:78px;
+    background:#FAFAFA ;
+    padding-bottom: 167px;
+   }
+   
+  .testimonial-slider{
+    margin-top: 41px;
+    position: relative;
+  }
+    .slider-singel-item{
+    width:360px !important;
+    height: 366px;
+    padding:52px 22px 51px 34px;
+    border: 1px solid  #d8d8d8 ;
+    transition: all linear 0.3s;
+    margin-right: 36px;
+    
+   }
+
+  .slider-singel-item:hover{
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+  border: 1px solid transparent;
+  background: #fff;
+   }
+
+   .slider-singel-item ul{
+    display: flex;
+    gap: 2px;
+    justify-content: center;
+    color:#FE8B75;
+    padding-left: 0 !important;
+   }
+.slider-singel-item p{
+  width: 304px;
+  font-size: 20px;
+  font-family: var(--Ubuntu);
+  font-weight: 400;
+  color: var(--text-color);
+  text-align: center;
+}
+.testimonials-person{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap ;
+  gap: 20px;
+  justify-content: center;
+  margin-top:61px;
+}
+.testimonials-person .testimonials-img{
+  width: 48px;
+  height: 48px;
+}
+
+.testimonials-person .testimonials-text h2{
+  font-size: 16px;
+  font-weight: 500;
+  font-family: var(--Ubuntu);
+  color: var(--text-color);
+  width: fit-content;
+
+}
+.testimonials-person .testimonials-text p{
+  font-size: 14px;
+  font-weight: 400;
+  font-family: var(--Ubuntu);
+  color: var(--text-color);
+  width: fit-content;
+
+}
+
+.myArr{
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border:1px solid #42454A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  bottom: -100px;
+
+}
+.myArr:hover{
+  background: #42454A;
+  color:#fff;
+
+}
+.prr{
+  left: 42%;
+}
+.nrr{
+  left: 48%;
+}
+/* ---------------------------------------- Testimonial part End ------------------------------ */
+
+/* ---------------------------------------- Subcribe part start -------------------------------- */
+#Subcriber{
+  margin-top:121px;
+ 
+}
+.subcriber-item{
+  gap: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top:59px;
+  margin-bottom: 33px;
+
+}
+
+.emailText{
+  width: 400px;
+  height: 81px;
+  border-radius: 10px;
+  border: 1px solid #F5F5F5;
+  background: #FAFAFA;
+}
+
+.emailBtn{
+  width: 196px;
+  height: 81px;
+  border-radius: 10px;
+  background: #42454A;
+}
+.emailBtn a{
+  color: #fbfbfb;
+  display: flex;
+  justify-content: center;
+  align-items:end;
+}
+/* ---------------------------------------- Subcribe part End ---------------------------------- */
+
+/* ---------------------------------------- Footer part Start ---------------------------------- */
+#footer{
+   padding-top: 99px;
+   background: #42454A;
+   position: relative;
+   padding-bottom: 118px;
+
+}
+.singel-footer-item h2{
+  font-size: 22px;
+  font-family: var(--Ubuntu);
+  font-weight: 700;
+  color:#FBFBFB ;
+  margin-bottom: 54px;
+}
+.footer-nav ul{
+  padding: 0;
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
+
+}
+.footer-nav ul li a{
+  font-size:16px;
+  font-family: var(--Ubuntu);
+  font-weight: 400;
+  color: #FBFBFB;
+} 
+.footer-row{
+  display: flex;
+  gap: 102px;
+  flex-wrap: wrap;
+  justify-content: end;
+}
+.social-icon{
+  display: flex;
+  gap: 16px;
+}
+.social-icon a{
+  width: 32px;
+  height: 32px;
+  background: #FBFBFB;
+  color:var(--text-color) !important;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  }
+
+  .footer-image{
+    width: 729px;
+    position: absolute;
+    left:0;
+    top:-112px;
+  }
+/* ---------------------------------------- Footer part End  ---------------------------------- */
+
+
